@@ -33,3 +33,14 @@ O portal é composto obrigatoriamente por **6 páginas HTML** integradas por uma
 * **RN02 (Cabeçalho da Carta)**: O nome de cada Pokémon deve ser exibido obrigatoriamente formatado em letras maiúsculas (`UPPERCASE`), antecedido pelo seu número de identificação na Pokédex (`#ID`) no topo do card.
 * **RN03 (Arte Oficial)**: As imagens exibidas nos cards devem ser obtidas estritamente a partir da chave de arte oficial (`sprites.other['official-artwork'].front_default`) fornecida pela PokéAPI
 * **RN04 (Fluxo de Versionamento)**: É terminantemente proibido realizar commits diretos na branch principal (`main`), sendo obrigatório trabalhar em *branches* por funcionalidade e realizar submissões via Pull Requests revisados por outro membro do grupo antes do *merge*.
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+#### **Membros:**
+* Arthur
+* Davi Capeline
+* Fabricio (tech lead)
+* Guilherme (PO)
+* Igor Kalil
+* Ygor Silva
+* Leonardo
