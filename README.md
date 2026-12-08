@@ -1,10 +1,10 @@
 ### **PokéCards TCG**
 
-O **PokéCards TCG** é um portal web multipáginas que consome a API REST pública PokéAPI para exibir os personagens na forma de cartas colecionáveis interativas no estilo TCG[1]. O projeto integra o desenvolvimento frontend (HTML5, CSS3 Grid/Flexbox e JavaScript ES6 assíncrono) com a Engenharia de Software, incluindo a especificação de requisitos, gestão ágil (Scrum/Kanban) e versionamento colaborativo via GitHub.
+O **PokéCards TCG** é um portal web multipáginas que consome a API REST pública PokéAPI para exibir os personagens na forma de cartas colecionáveis interativas no estilo TCG. O projeto integra o desenvolvimento frontend (HTML5, CSS3 Grid/Flexbox e JavaScript ES6 assíncrono) com a Engenharia de Software, incluindo a especificação de requisitos, gestão ágil (Scrum/Kanban) e versionamento colaborativo via GitHub.
 
 O portal é composto obrigatoriamente por **6 páginas HTML** integradas por uma barra de navegação superior global:
 
-1. **index.html**: Página de apresentação do projeto, abordando o propósito do portal, contextualização da PokéAPI e tecnologias utilizadas[3].
+1. **index.html**: Página de apresentação do projeto, abordando o propósito do portal, contextualização da PokéAPI e tecnologias utilizadas.
 2. **4 Páginas Elementais (** **agua.html** **,** **fogo.html** **,** **planta.html** **,** **terra.html** **)**: Páginas temáticas que renderizam dinamicamente, no mínimo, **6 cartas colecionáveis** de Pokémon da respectiva categoria.
 3. **equipe.html**: Vitrine de apresentação dos alunos com foto local, nome completo, papel na metodologia ágil, atribuições técnicas e link do GitHub individual.
 
@@ -22,10 +22,10 @@ O portal é composto obrigatoriamente por **6 páginas HTML** integradas por uma
 #### **Requisitos Não Funcionais (RNFs)**
 
 * **RNF01**: A listagem de cartas colecionáveis deve ser responsiva, exibindo 3 colunas em telas Desktop, 2 colunas em Tablets e 1 coluna em Smartphones através de CSS Grid ou Flexbox.
-* **RNF02**: O código frontend deve ser construído com HTML5 semântico e CSS3 modularizado por responsabilidade (estilos globais, anatomia dos cards e temas elementais)[2].
+* **RNF02**: O código frontend deve ser construído com HTML5 semântico e CSS3 modularizado por responsabilidade (estilos globais, anatomia dos cards e temas elementais).
 * **RNF03**: As cartas devem simular a estética de cards colecionáveis de livraria, apresentando bordas com cantos arredondados na cor do elemento, cabeçalho estilizado, badges de tipos e destaque para a ilustração oficial.
-* **RNF04**: Toda a lógica de consumo assíncrono de dados da PokéAPI e manipulação do DOM deve ser centralizada exclusivamente no arquivo `js/api.js`[10][12].
-* **RNF05**: Todas as fotografias dos integrantes devem ser armazenadas localmente no repositório e acessadas via caminhos relativos na pasta `img/equipe/`[10][13].
+* **RNF04**: Toda a lógica de consumo assíncrono de dados da PokéAPI e manipulação do DOM deve ser centralizada exclusivamente no arquivo `js/api.js`.
+* **RNF05**: Todas as fotografias dos integrantes devem ser armazenadas localmente no repositório e acessadas via caminhos relativos na pasta `img/equipe/`.
 
 #### **Regras de Negócio (RNs)**
 
