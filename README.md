@@ -36,11 +36,12 @@ O portal é composto obrigatoriamente por **6 páginas HTML** integradas por uma
 
 ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-#### **Membros:**
-* Arthur
-* Davi Capeline
-* Fabricio (tech lead)
-* Guilherme (PO)
-* Igor Kalil
-* Ygor Silva
-* Leonardo
+| Alunos | Links [GitHub] |
+| --- | --- |
+| Arthur Ribas | https://github.com/arthurribas-spec |
+| Davi Capeline | https://github.com/davicapeline |
+| Fabricio (tech lead) | https://github.com/Fabricio-Pimentel |
+| Guilherme (PO) | https://github.com/guilhermemr25 |
+| Igor Kalil | https://github.com/Igor-Kalil |
+| Ygor Silva | https://github.com/ygor2526 |
+| Leonardo Santos | https://github.com/leonardossantos8-ui |
